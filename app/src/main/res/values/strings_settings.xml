@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_heading">App Settings &amp; Preferences</string>
+    <string name="settings_subheading">Manage profile, notifications, security &amp; AI navigator options</string>
+    <string name="settings_profile_line">Email: %1$s • Role: %2$s</string>
+    <string name="settings_tts">Newton Navigator Voice (TTS)</string>
+    <string name="settings_tts_subtitle">Read AI assistant answers aloud using speech synthesis</string>
+    <string name="settings_language_subtitle">English, isiZulu or Afrikaans</string>
+    <string name="settings_security_support">Security &amp; Support</string>
+    <string name="settings_change_password">Change Account Password</string>
+    <string name="settings_change_password_subtitle">Update your Newton House intranet credentials</string>
+    <string name="settings_clear_cache">Clear Cache &amp; Re-Sync Database</string>
+    <string name="settings_clear_cache_subtitle">Force fresh re-sync from Cloud Server</string>
+    <string name="settings_helpdesk">Helpdesk &amp; Technical Support</string>
+    <string name="settings_helpdesk_subtitle">Email support@newtonhouse.co.za</string>
+    <string name="settings_cache_cleared">Database cache cleared &amp; re-synced successfully.</string>
+    <string name="settings_contacting_support">Contacting support at support@newtonhouse.co.za</string>
+    <string name="settings_sign_out">Sign Out of Portal</string>
+    <string name="settings_version">Newton House Student Intranet • Version 1.0.0 (Build 2026.1)</string>
+    <string name="settings_current_password">Current Password</string>
+    <string name="settings_new_password">New Password (min 8 chars)</string>
+    <string name="settings_update">Update</string>
+    <string name="settings_password_updated">Password updated successfully.</string>
+</resources>

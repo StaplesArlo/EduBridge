@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_open_menu">Maak spyskaart oop</string>
+    <string name="nav_coming_soon">Hierdie bladsy word nog gebou.</string>
+    <string name="nav_signed_in_as">Aangemeld as %1$s</string>
+    <string name="contacts_directory">Kontakgids</string>
+    <string name="academic_centre">Akademiese Sentrum</string>
+    <string name="notice_board">Kennisgewingbord</string>
+    <string name="media_gallery">Mediagalery</string>
+    <string name="invoices_and_fees">Fakture &amp; Fooie</string>
+    <string name="campus_maps">Kampuskaarte</string>
+    <string name="admin_console">Administrasiekonsole</string>
+    <string name="marks_moderation">Puntemoderering</string>
+    <string name="students_list">Leerders</string>
+    <string name="forms_title">Vorms</string>
+    <string name="calendar_title">Kalender</string>
+    <string name="wellness_title">Welstand</string>
+    <string name="settings_title_intranet">Instellings</string>
+    <string name="publish">Publiseer</string>
+    <string name="staff_directory">Personeelgids</string>
+    <string name="helpdesk_title">Hulptoonbank</string>
+    <string name="change_password">Verander Wagwoord</string>
+    <string name="clear_cache">Vee Kas Uit &amp; Sinkroniseer Weer</string>
+</resources>

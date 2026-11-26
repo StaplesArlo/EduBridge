@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_offline_cached">Awuxhunyiwe ku-inthanethi. Kuboniswa imininingwane egciniwe.</string>
+    <string name="state_no_data_yet">Ayikho imininingwane okwamanje</string>
+    <string name="error_network_unavailable">Inethiwekhi ayitholakali. Sicela uhlole ukuxhumana kwakho.</string>
+    <string name="error_invalid_credentials">Imininingwane yokungena ayilungile. Sicela uhlole igama lomsebenzisi nephasiwedi.</string>
+    <string name="error_not_logged_in">Awungenile. Sicela ungene futhi.</string>
+    <string name="error_field_required">Le ndawo iyadingeka</string>
+    <string name="error_invalid_email">Faka ikheli le-imeyili elivumelekile</string>
+    <string name="error_username_too_short">Igama lomsebenzisi kufanele libe nezinhlamvu ezi-3 okungenani</string>
+    <string name="error_password_too_short">Iphasiwedi kufanele ibe nezinhlamvu ezi-6 okungenani</string>
+    <string name="error_new_password_too_short">Iphasiwedi entsha kufanele ibe nezinhlamvu ezi-8 okungenani</string>
+    <string name="error_loading_events">Akukwazanga ukulayisha imicimbi yesikole.</string>
+    <string name="error_loading_marks">Akukwazanga ukulayisha amamaki.</string>
+</resources>

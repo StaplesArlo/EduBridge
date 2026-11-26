@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="events_heading">Skoolgeleenthede-kalender</string>
+    <string name="events_subheading">Tik op \'n dag om te filter, of tik op \'n geleentheid om dit op die kaart te sien</string>
+    <string name="events_upcoming">Komende Geleenthede</string>
+    <string name="events_on_date">Geleenthede op %1$s</string>
+    <string name="events_show_all">Wys alles</string>
+    <string name="events_empty">Nog geen geleenthede nie</string>
+    <string name="events_all_day">Hele dag</string>
+    <string name="events_location_tbc">Plek word nog bevestig</string>
+    <string name="events_view_map">Kaart</string>
+    <string name="events_previous_month">Vorige maand</string>
+    <string name="events_next_month">Volgende maand</string>
+    <string name="events_no_event_selected">Geen geleentheid gekies nie. Gaan terug na die kalender en tik op \'n geleentheid.</string>
+    <string name="events_map_offline">Die kaart benodig \'n internetverbinding. Jy kan steeds die plek in Google Maps oopmaak.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="events_heading">School Events Calendar</string>
+    <string name="events_subheading">Tap a day to filter, or tap an event to see it on the map</string>
+    <string name="events_upcoming">Upcoming Events</string>
+    <string name="events_on_date">Events on %1$s</string>
+    <string name="events_show_all">Show all</string>
+    <string name="events_empty">No events yet</string>
+    <string name="events_all_day">All day</string>
+    <string name="events_location_tbc">Location to be confirmed</string>
+    <string name="events_view_map">Map</string>
+    <string name="events_previous_month">Previous month</string>
+    <string name="events_next_month">Next month</string>
+    <string name="events_no_event_selected">No event selected. Go back to the calendar and tap an event.</string>
+    <string name="events_map_offline">The map needs an internet connection. You can still open the location in Google Maps.</string>
+</resources>

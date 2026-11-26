@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="events_heading">Ikhalenda Yemicimbi Yesikole</string>
+    <string name="events_subheading">Thepha usuku ukuze uhlunge, noma uthephe umcimbi ukuze uwubone ebalazweni</string>
+    <string name="events_upcoming">Imicimbi Ezayo</string>
+    <string name="events_on_date">Imicimbi ngo-%1$s</string>
+    <string name="events_show_all">Bonisa konke</string>
+    <string name="events_empty">Ayikho imicimbi okwamanje</string>
+    <string name="events_all_day">Usuku lonke</string>
+    <string name="events_location_tbc">Indawo izoqinisekiswa</string>
+    <string name="events_view_map">Ibalazwe</string>
+    <string name="events_previous_month">Inyanga edlule</string>
+    <string name="events_next_month">Inyanga ezayo</string>
+    <string name="events_no_event_selected">Akukho mcimbi okhethiwe. Buyela ekhalendeni uthephe umcimbi.</string>
+    <string name="events_map_offline">Ibalazwe lidinga i-inthanethi. Usengakwazi ukuvula indawo ku-Google Maps.</string>
+</resources>

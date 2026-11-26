@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="progress_title">Amashadi Enqubekela Phambili</string>
+    <string name="progress_heading">Inqubekela Phambili Yami</string>
+    <string name="progress_subheading">Amamaki akho ngesifundo nokuthi ashintshe kanjani ngokuhamba kwesikhathi</string>
+    <string name="progress_overall_average">Isilinganiso Sesonke</string>
+    <string name="progress_average_per_subject">Isilinganiso Ngesifundo</string>
+    <string name="progress_over_time">Amamaki Ngokuhamba Kwesikhathi</string>
+    <string name="progress_subject_breakdown">Ukuhlukaniswa Kwezifundo</string>
+    <string name="progress_no_student">Ayikho iphrofayili yomfundi exhunywe kule akhawunti okwamanje.</string>
+</resources>

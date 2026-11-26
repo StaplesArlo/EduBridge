@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_heading">Programinstellings &amp; Voorkeure</string>
+    <string name="settings_subheading">Bestuur profiel, kennisgewings, sekuriteit &amp; KI-navigator-opsies</string>
+    <string name="settings_profile_line">E-pos: %1$s • Rol: %2$s</string>
+    <string name="settings_tts">Newton Navigator-stem (TTS)</string>
+    <string name="settings_tts_subtitle">Lees KI-assistent se antwoorde hardop voor</string>
+    <string name="settings_language_subtitle">Engels, isiZulu of Afrikaans</string>
+    <string name="settings_security_support">Sekuriteit &amp; Ondersteuning</string>
+    <string name="settings_change_password">Verander Rekeningwagwoord</string>
+    <string name="settings_change_password_subtitle">Werk jou Newton House-intranetbesonderhede by</string>
+    <string name="settings_clear_cache">Vee Kas Uit &amp; Sinkroniseer Weer</string>
+    <string name="settings_clear_cache_subtitle">Dwing \'n nuwe sinkronisasie vanaf die bediener</string>
+    <string name="settings_helpdesk">Hulptoonbank &amp; Tegniese Ondersteuning</string>
+    <string name="settings_helpdesk_subtitle">E-pos support@newtonhouse.co.za</string>
+    <string name="settings_cache_cleared">Kas is suksesvol uitgevee en weer gesinkroniseer.</string>
+    <string name="settings_contacting_support">Kontak ondersteuning by support@newtonhouse.co.za</string>
+    <string name="settings_sign_out">Teken Uit by Portaal</string>
+    <string name="settings_version">Newton House Leerder-intranet • Weergawe 1.0.0 (Build 2026.1)</string>
+    <string name="settings_current_password">Huidige Wagwoord</string>
+    <string name="settings_new_password">Nuwe Wagwoord (min. 8 karakters)</string>
+    <string name="settings_update">Werk By</string>
+    <string name="settings_password_updated">Wagwoord suksesvol bygewerk.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="biometric_sign_in">Ngena ngezigxivizo zeminwe</string>
+    <string name="biometric_use_password">Sebenzisa iphasiwedi</string>
+    <string name="biometric_not_available">Ukuvula ngezigxivizo zeminwe noma ngobuso akusethiwe kule divayisi.</string>
+    <string name="biometric_turned_on">Ukukhiya nge-biometric kuvuliwe. Manje ungangena ngezigxivizo zeminwe yakho.</string>
+    <string name="biometric_turned_off">Ukukhiya nge-biometric kuvaliwe.</string>
+</resources>

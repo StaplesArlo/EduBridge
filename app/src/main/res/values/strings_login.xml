@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_portal_name">Student Intranet</string>
+    <string name="login_sign_in_heading">Sign in to your account</string>
+    <string name="login_sign_in_subtitle">Use your school username or email and password</string>
+    <string name="login_email">Username or email</string>
+    <string name="login_password">Password</string>
+    <string name="login_show">Show</string>
+    <string name="login_hide">Hide</string>
+    <string name="login_sign_in_button">Sign In</string>
+    <string name="login_secure_note">Your credentials are sent securely to the Newton House API.</string>
+</resources>

@@ -1,0 +1,171 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">EduBridge</string>
+    <string name="splash_message">Laai EduBridge...</string>
+
+    <!-- Screens -->
+    <string name="login_title">Meld Aan</string>
+    <string name="biometric_title">Biometriese Toegang</string>
+    <string name="dashboard_title">Paneelbord</string>
+    <string name="students_title">Kies Student</string>
+    <string name="results_title">Uitslae</string>
+    <string name="attendance_title">Bywoning</string>
+    <string name="timetable_title">Rooster</string>
+    <string name="messages_title">Boodskappe</string>
+    <string name="message_detail_title">Boodskap Detail</string>
+    <string name="notices_title">Kennisgewings</string>
+    <string name="settings_title">Instellings</string>
+    <string name="language_title">Taal</string>
+    <string name="sync_status_title">Sinkroniseer Status</string>
+    <string name="profile_title">Profiel</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Stoor</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_logout">Teken Uit</string>
+    <string name="action_retry">Probeer Weer</string>
+    <string name="action_delete">Vee Uit</string>
+    <string name="action_edit">Wysig</string>
+    <string name="action_continue">Gaan Voort</string>
+    <string name="action_back">Terug</string>
+    <string name="action_next">Volgende</string>
+    <string name="action_submit">Indien</string>
+
+    <!-- States / Errors -->
+    <string name="state_loading">Laai...</string>
+    <string name="state_error">’n Fout het plaasgevind</string>
+    <string name="state_no_connection">Geen internetverbinding</string>
+    <string name="state_empty">Geen data beskikbaar</string>
+    <string name="state_success">Operasie suksesvol</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Tuis</string>
+    <string name="nav_academics">Akademies</string>
+    <string name="nav_timetable">Rooster</string>
+    <string name="nav_messages">Boodskappe</string>
+    <string name="nav_settings">Instellings</string>
+
+    <!-- Authentication -->
+    <string name="splash_tagline">Mobiele Skool- en Ouerportaal</string>
+    <string name="login_welcome">Welkom Terug</string>
+    <string name="login_subtitle">Kry veilige toegang tot jou student se akademiese reis en skoolopdaterings.</string>
+    <string name="login_email_label">Institusionele e-pos</string>
+    <string name="login_email_error">Voer ’n geldige institusionele e-posadres in</string>
+    <string name="login_continue_sso">Gaan voort met SSO</string>
+    <string name="login_create_account">Skep Ouerrekening</string>
+    <string name="login_encrypted_note">Beveilig met 256-bis-enkripsie</string>
+    <string name="biometric_welcome">Welkom terug, %1$s</string>
+    <string name="biometric_prompt">Raak die sensor om jou identiteit te verifieer</string>
+    <string name="biometric_verifying">Verifieer identiteit…</string>
+    <string name="biometric_use_sso">Gebruik eerder SSO-aanmelding</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hallo, %1$s</string>
+    <string name="dashboard_subtitle">Alles lyk goed met %1$s se akademiese vordering vandag.</string>
+    <string name="dashboard_academic_overview">Akademiese Oorsig</string>
+    <string name="dashboard_attendance_rate">Bywoningskoers</string>
+    <string name="dashboard_today_classes">Vandag se Klasse</string>
+    <string name="dashboard_view_schedule">Sien Volledige Rooster</string>
+    <string name="dashboard_no_classes">Geen klasse geskeduleer vandag nie</string>
+    <string name="dashboard_recent_notices">Onlangse Kennisgewings</string>
+    <string name="dashboard_see_all">Sien Alles</string>
+
+    <!-- Student selection -->
+    <string name="students_heading">Kies ’n Student</string>
+    <string name="students_subtitle">Skakel tussen jou kinders se profiele om hul akademiese vordering en roosters te sien.</string>
+    <string name="students_registered">Geregistreerde Studente</string>
+    <string name="students_selected">Gekies</string>
+
+    <!-- Results -->
+    <string name="results_current_standing">Huidige Stand</string>
+    <string name="results_overall_grade">Algehele Graad</string>
+    <string name="results_subject_breakdown">Vak-uiteensetting</string>
+    <string name="results_filter_term1">Kwartaal 1</string>
+    <string name="results_filter_term2">Kwartaal 2</string>
+    <string name="results_filter_term3">Kwartaal 3</string>
+    <string name="results_filter_final">Finaal</string>
+
+    <!-- Attendance -->
+    <string name="attendance_overall">Algehele Bywoning</string>
+    <string name="attendance_academic_year">Huidige Akademiese Jaar 2026</string>
+    <string name="attendance_present">Teenwoordig</string>
+    <string name="attendance_absent">Afwesig</string>
+    <string name="attendance_late">Laat</string>
+    <string name="attendance_recent_records">Onlangse Rekords</string>
+    <string name="attendance_no_notes">Geen spesifieke opmerkings vir hierdie sessie aangeteken nie.</string>
+
+    <!-- Timetable -->
+    <string name="timetable_weekly">Weeklikse Rooster</string>
+    <string name="timetable_no_classes">Geen klasse vir hierdie dag geskeduleer nie</string>
+    <string name="timetable_classes_count">Jy het %1$d klasse geskeduleer</string>
+
+    <!-- Maps -->
+    <string name="maps_title">Skool Ligging</string>
+    <string name="maps_open">Open in Google Maps</string>
+
+    <string name="settings_app_preferences">Programvoorkeure</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_offline_sync">Aflyn &amp; Sinkronisasie</string>
+    <string name="settings_offline_sync_subtitle">Bestuur gebergde data en sinkronisasie</string>
+    <string name="settings_appearance">Donker Modus</string>
+    <string name="settings_appearance_subtitle">Gebruik ’n donkerder koppelvlaktema</string>
+    <string name="settings_notifications_section">Kennisgewings</string>
+    <string name="settings_push_notifications">Stootkennisgewings</string>
+    <string name="settings_push_notifications_subtitle">Waarskuwings vir uitslae, kennisgewings en boodskappe</string>
+    <string name="settings_security_section">Sekuriteit</string>
+    <string name="settings_biometric">Biometriese Aanmelding</string>
+    <string name="settings_biometric_subtitle">Ontsluit met vingerafdruk of gesig</string>
+    <string name="language_heading">Kies Jou Taal</string>
+    <string name="language_subtitle">Kies jou voorkeurtaal vir kennisgewings, verslae en kommunikasie.</string>
+    <string name="language_available">Beskikbare Tale</string>
+    <string name="language_current">Huidige</string>
+    <string name="language_note">Om jou taal te verander werk die koppelvlak en stelselboodskappe by. Persoonlike boodskappe van onderwysers bly in die taal waarin dit gestuur is.</string>
+    <string name="language_confirm">Bevestig Keuse</string>
+    <string name="sync_up_to_date">Op datum</string>
+    <string name="sync_last_synced">Laas Gesinkroniseer</string>
+    <string name="sync_local_storage">Plaaslike Berging</string>
+    <string name="sync_now">Sinkroniseer Nou</string>
+    <string name="sync_settings_section">Sinkronisasie-instellings</string>
+    <string name="sync_auto_background">Outomatiese Agtergrondsinkronisasie</string>
+    <string name="sync_auto_background_subtitle">Hou data outomaties bygewerk</string>
+    <string name="sync_wifi_only">Sinkroniseer slegs op Wi-Fi</string>
+    <string name="sync_wifi_only_subtitle">Bespaar mobiele datagebruik</string>
+    <string name="sync_offline_note">Aflynmodus laat jou vantevore afgelaaide akademiese data sonder ’n verbinding sien. Veranderinge wat aflyn gemaak word sinkroniseer wanneer jy weer koppel.</string>
+    <string name="sync_offline_availability">Aflynbeskikbaarheid</string>
+    <string name="sync_item_timetable">Rooster</string>
+    <string name="sync_item_results">Eksamenuitslae</string>
+    <string name="sync_item_notices">Kennisgewingbord</string>
+    <string name="sync_item_attendance">Bywoning</string>
+    <string name="sync_in_progress">Sinkroniseer…</string>
+    <string name="notice_priority_high">Hoë Prioriteit</string>
+    <string name="notice_priority_medium">Medium Prioriteit</string>
+    <string name="notice_priority_low">Lae Prioriteit</string>
+    <string name="notice_broadcast">Alle Grade</string>
+    <string name="notice_read_more">Lees Meer</string>
+    <string name="notices_empty">Geen kennisgewings om te wys nie</string>
+    <string name="messages_subtitle">Jou gemagtigde inkassie</string>
+    <string name="messages_filter_all">Almal</string>
+    <string name="messages_filter_unread">Ongelees</string>
+    <string name="messages_empty">Nog geen boodskappe nie</string>
+    <string name="message_unread_badge">Nuut</string>
+    <string name="message_from">Van</string>
+    <string name="message_reply">Antwoord</string>
+    <string name="profile_role">Rol</string>
+    <string name="profile_email">E-pos</string>
+    <string name="profile_account_section">Rekeningbestuur</string>
+    <string name="profile_personal_info">Persoonlike Inligting</string>
+    <string name="profile_personal_info_subtitle">Werk naam en kontakinligting by</string>
+    <string name="profile_notification_prefs">Kennisgewingvoorkeure</string>
+    <string name="profile_notification_prefs_subtitle">Stoot, e-pos en SMS</string>
+    <string name="profile_privacy">Privaatheid &amp; Sekuriteit</string>
+    <string name="profile_privacy_subtitle">Verander wagwoord en 2FA</string>
+    <string name="profile_linked_students">Gekoppelde Studente</string>
+    <string name="profile_member_since">Lid Sedert</string>
+    <string name="profile_app_version">Programweergawe</string>
+    <string name="role_parent">Ouer</string>
+    <string name="role_student">Student</string>
+    <string name="role_teacher">Onderwyser</string>
+    <string name="role_admin">Administrateur</string>
+    <string name="sync_just_now">Nou net</string>
+    <string name="sync_minutes_ago">%1$d min gelede</string>
+</resources>

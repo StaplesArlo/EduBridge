@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="biometric_sign_in">Sign in with fingerprint</string>
+    <string name="biometric_use_password">Use password</string>
+    <string name="biometric_not_available">Fingerprint or face unlock is not set up on this device.</string>
+    <string name="biometric_turned_on">Biometric lock is on. You can now sign in with your fingerprint.</string>
+    <string name="biometric_turned_off">Biometric lock is off.</string>
+</resources>

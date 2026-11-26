@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="biometric_sign_in">Teken in met vingerafdruk</string>
+    <string name="biometric_use_password">Gebruik wagwoord</string>
+    <string name="biometric_not_available">Vingerafdruk- of gesigontsluiting is nie op hierdie toestel opgestel nie.</string>
+    <string name="biometric_turned_on">Biometriese slot is aan. Jy kan nou met jou vingerafdruk inteken.</string>
+    <string name="biometric_turned_off">Biometriese slot is af.</string>
+</resources>

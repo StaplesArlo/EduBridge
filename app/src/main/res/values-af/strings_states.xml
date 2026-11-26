@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_offline_cached">Jy is vanlyn. Gestoorde data word gewys.</string>
+    <string name="state_no_data_yet">Nog geen data nie</string>
+    <string name="error_network_unavailable">Netwerk nie beskikbaar nie. Gaan asseblief jou verbinding na.</string>
+    <string name="error_invalid_credentials">Ongeldige aanmeldbesonderhede. Gaan asseblief jou gebruikersnaam en wagwoord na.</string>
+    <string name="error_not_logged_in">Jy is nie aangemeld nie. Teken asseblief weer in.</string>
+    <string name="error_field_required">Hierdie veld is verpligtend</string>
+    <string name="error_invalid_email">Voer \'n geldige e-posadres in</string>
+    <string name="error_username_too_short">Gebruikersnaam moet ten minste 3 karakters hê</string>
+    <string name="error_password_too_short">Wagwoord moet ten minste 6 karakters hê</string>
+    <string name="error_new_password_too_short">Nuwe wagwoord moet ten minste 8 karakters hê</string>
+    <string name="error_loading_events">Kon nie skoolgeleenthede laai nie.</string>
+    <string name="error_loading_marks">Kon nie punte laai nie.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_heading">Izilungiselelo Nokuthandayo Kohlelo</string>
+    <string name="settings_subheading">Phatha iphrofayili, izaziso, ukuphepha nezinketho ze-AI navigator</string>
+    <string name="settings_profile_line">I-imeyili: %1$s • Indima: %2$s</string>
+    <string name="settings_tts">Izwi le-Newton Navigator (TTS)</string>
+    <string name="settings_tts_subtitle">Funda izimpendulo zomsizi we-AI ngokuzwakalayo</string>
+    <string name="settings_language_subtitle">IsiNgisi, isiZulu noma isiBhunu</string>
+    <string name="settings_security_support">Ukuphepha Nokusekelwa</string>
+    <string name="settings_change_password">Shintsha Iphasiwedi Ye-akhawunti</string>
+    <string name="settings_change_password_subtitle">Buyekeza imininingwane yakho yokungena ye-intranethi ye-Newton House</string>
+    <string name="settings_clear_cache">Sula Inqolobane Bese Uvumelanisa Kabusha</string>
+    <string name="settings_clear_cache_subtitle">Phoqa ukuvumelanisa okusha kusuka kuseva</string>
+    <string name="settings_helpdesk">Usizo Nokusekelwa Kwezobuchwepheshe</string>
+    <string name="settings_helpdesk_subtitle">Thumela i-imeyili ku-support@newtonhouse.co.za</string>
+    <string name="settings_cache_cleared">Inqolobane isuliwe futhi yavumelaniswa kabusha ngempumelelo.</string>
+    <string name="settings_contacting_support">Kuxhunyanwa nosizo ku-support@newtonhouse.co.za</string>
+    <string name="settings_sign_out">Phuma Kuphothali</string>
+    <string name="settings_version">I-intranethi Yabafundi ye-Newton House • Inguqulo 1.0.0 (Build 2026.1)</string>
+    <string name="settings_current_password">Iphasiwedi Yamanje</string>
+    <string name="settings_new_password">Iphasiwedi Entsha (okungenani izinhlamvu ezi-8)</string>
+    <string name="settings_update">Buyekeza</string>
+    <string name="settings_password_updated">Iphasiwedi ibuyekezwe ngempumelelo.</string>
+</resources>

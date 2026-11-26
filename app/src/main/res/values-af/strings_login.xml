@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_portal_name">Leerder-intranet</string>
+    <string name="login_sign_in_heading">Teken in op jou rekening</string>
+    <string name="login_sign_in_subtitle">Gebruik jou skool-gebruikersnaam of e-pos en wagwoord</string>
+    <string name="login_email">Gebruikersnaam of e-pos</string>
+    <string name="login_password">Wagwoord</string>
+    <string name="login_show">Wys</string>
+    <string name="login_hide">Versteek</string>
+    <string name="login_sign_in_button">Teken In</string>
+    <string name="login_secure_note">Jou aanmeldbesonderhede word veilig na die Newton House-API gestuur.</string>
+</resources>

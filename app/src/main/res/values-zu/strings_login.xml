@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_portal_name">I-intranethi Yabafundi</string>
+    <string name="login_sign_in_heading">Ngena ku-akhawunti yakho</string>
+    <string name="login_sign_in_subtitle">Sebenzisa igama lomsebenzisi noma i-imeyili yesikole kanye nephasiwedi</string>
+    <string name="login_email">Igama lomsebenzisi noma i-imeyili</string>
+    <string name="login_password">Iphasiwedi</string>
+    <string name="login_show">Bonisa</string>
+    <string name="login_hide">Fihla</string>
+    <string name="login_sign_in_button">Ngena</string>
+    <string name="login_secure_note">Imininingwane yakho yokungena ithunyelwa ngokuphephile ku-API ye-Newton House.</string>
+</resources>

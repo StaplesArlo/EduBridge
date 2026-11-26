@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="state_offline_cached">You\'re offline. Showing cached data.</string>
+    <string name="state_no_data_yet">No data yet</string>
+    <string name="error_network_unavailable">Network unavailable. Please check your connection.</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please check your username and password.</string>
+    <string name="error_not_logged_in">You are not signed in. Please sign in again.</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_username_too_short">Username must be at least 3 characters</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="error_new_password_too_short">New password must be at least 8 characters</string>
+    <string name="error_loading_events">Could not load school events.</string>
+    <string name="error_loading_marks">Could not load marks.</string>
+</resources>

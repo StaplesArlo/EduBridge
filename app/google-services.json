@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932954401567",
+    "project_id": "newtonhouse-intranet",
+    "storage_bucket": "newtonhouse-intranet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932954401567:android:c26eb7fba209a2d1e1de2a",
+        "android_client_info": {
+          "package_name": "intranet.newtonhouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOdwFh104f3W4JpveksU_BdVI9ywy2RiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

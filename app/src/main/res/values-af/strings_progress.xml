@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="progress_title">Vorderingsgrafieke</string>
+    <string name="progress_heading">My Vordering</string>
+    <string name="progress_subheading">Jou punte per vak en hoe dit oor tyd verander het</string>
+    <string name="progress_overall_average">Algehele Gemiddeld</string>
+    <string name="progress_average_per_subject">Gemiddeld per Vak</string>
+    <string name="progress_over_time">Punte Oor Tyd</string>
+    <string name="progress_subject_breakdown">Vakuiteensetting</string>
+    <string name="progress_no_student">Geen leerderprofiel is nog aan hierdie rekening gekoppel nie.</string>
+</resources>

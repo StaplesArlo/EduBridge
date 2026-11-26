@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="progress_title">Progress Charts</string>
+    <string name="progress_heading">My Progress</string>
+    <string name="progress_subheading">Your marks per subject and how they changed over time</string>
+    <string name="progress_overall_average">Overall Average</string>
+    <string name="progress_average_per_subject">Average per Subject</string>
+    <string name="progress_over_time">Marks Over Time</string>
+    <string name="progress_subject_breakdown">Subject Breakdown</string>
+    <string name="progress_no_student">No student profile is linked to this account yet.</string>
+</resources>
